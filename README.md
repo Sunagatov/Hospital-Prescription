@@ -2,6 +2,8 @@
 
 A Vaadin application for managing doctors, patients and their prescriptions.
 
+> **Historical example · 2018.** The setup below describes the original toolchain. Use an isolated local environment for this project.
+
 <p>
   <a href="https://buymeacoffee.com/lucky_1uck">
     <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
@@ -42,13 +44,3 @@ the JDBC connection uses the relative file database `db`.
 
 This repository retains the original Vaadin 7 and Jetty 8 toolchain; use the
 declared Java 8 environment when reproducing the exercise.
-
-## ☕ Support the project
-
-If this project helps you learn or build, you can support its development.
-
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
